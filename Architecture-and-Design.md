@@ -6,4 +6,4 @@
 
 
 <hr>
-<h3> Design: </h3>
+<h3> Detailed design of the DB components: </h3>
