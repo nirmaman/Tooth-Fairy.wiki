@@ -11,6 +11,6 @@
 <hr>
 <h3> Detailed design of the DB components: </h3>
 
-<img align="center" src="https://i.ibb.co/bzzSFJ1/Screen-Shot-2021-04-20-at-14-19-28.png" width="700">
+<img align="center" src="https://i.ibb.co/9Z9vF25/Whats-App-Image-2021-04-20-at-12-29-20.jpg" width="700">
 
 <hr>
