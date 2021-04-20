@@ -1,6 +1,6 @@
 <h3> Flowchart: </h3>
 
-<img align="center" src="https://i.ibb.co/WpN1zHv/Whats-App-Image-2021-04-14-at-14-12-21.jpg" width="700">
+<img align="center" src="https://i.ibb.co/bzzSFJ1/Screen-Shot-2021-04-20-at-14-19-28.png" width="700">
 <hr>
 
 <h3> Architecture: </h3>
