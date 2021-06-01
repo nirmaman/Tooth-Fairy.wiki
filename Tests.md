@@ -106,7 +106,7 @@
 <td>The user login to the website and fill in all the inputs feilds that are in the request to book an appointment form. Then the user press "Submit"</td>
 <td align="center">User Email: <a href="mailto:aaa@gmail.com">aaa@gmail.com</a> User Password : 123456789</td>
 <td>A message that says "Your request sent to the admin" will be shown on the screen.</td>
-<td></td>
-<td></td>
+<td>Once the user filled the form and pressed "send", a message that says "Your request sent has been received by the system" is shown on the screen.</td>
+<td>Pass</td>
 </tr>
 </table>
