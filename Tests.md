@@ -34,10 +34,10 @@
 <td>Login - an admin can enter to the page of admin</td>
 <td>The admin needs to be considered as an admin.</td>
 <td>In the login page, enter email and password of an admin.</td>
-<td align="center">Admin Email: <a href="mailto: admin@gmail.com"> admin@gmail.com</a> Admin Password : 987654321</td>
+<td align="center">Admin Email: <a href="mailto: my.tooth.fairy0@gmail.com"> my.tooth.fairy0@gmail.com</a> Admin Password# </td>
 <td>The admin will pass to the page of managment panel.</td>
-<td></td>
-<td></td>
+<td>Once the admin connect to the website, he transfered to the managment panel.</td>
+<td>Pass</td>
 </tr>
 <tr>
 <td align="center">4</td>
